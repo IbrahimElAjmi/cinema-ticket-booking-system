@@ -1,0 +1,24 @@
+# Compiled executables
+main
+main.exe
+bib.exe
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Precompiled headers
+*.gch
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
